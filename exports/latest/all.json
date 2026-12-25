@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:17:01.488Z",
+  "generated_at": "2026-12-25T10:25:50.135Z",
   "source_url": "https://zip.cm.edu.kg/all.json",
   "source_generated_at": "2026-07-09T02:51:33.834683",
   "seed": "2026-07-09",
@@ -4051,10 +4051,10 @@
     }
   ],
   "rejected_update": {
-    "checked_at": "2026-12-24T10:17:01.488Z",
+    "checked_at": "2026-12-25T10:25:50.135Z",
     "reasons": [
       "selected total dropped from 294 to 257",
-      "source total dropped from 13420 to 6035",
+      "source total dropped from 13420 to 5985",
       "countries disappeared: BD, EC, HR, KH, MK, SI, UA, UZ, VG"
     ]
   }
